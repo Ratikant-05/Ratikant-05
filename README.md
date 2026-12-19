@@ -8,7 +8,7 @@ Full-stack engineer. I build lending platforms, staff consoles, AI tools and mob
 
 ### Selected work
 
-- [Astra](https://www.ratikant.com/work/astra): crypto posture platform that finds where a lender uses cryptography and plans the move to post-quantum crypto
+- [Qastron](https://www.ratikant.com/work/qastron): crypto posture platform that finds where a lender uses cryptography and plans the move to post-quantum crypto
 - [Fluxora](https://www.ratikant.com/work/fluxora): AI data assistant; staff ask in plain English or Hindi and Claude answers from the live lending database
 - [Quikkred CRM · LOS · LMS](https://www.ratikant.com/work/quikkred-crm-los-lms): lending operations CRM covering origination, servicing, collections and reporting
 - [Quikkred](https://www.ratikant.com/work/quikkred-landing): digital lending platform, from the public site to the borrower dashboard
